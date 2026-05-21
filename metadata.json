@@ -1,0 +1,8 @@
+{
+  "name": "Java Career Blueprint 2028",
+  "description": "An interactive, high-intensity 100-day curriculum scheduler, career dashboard, and workspace built with the Bold Typography theme to help developers secure software engineering jobs in 2028.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
